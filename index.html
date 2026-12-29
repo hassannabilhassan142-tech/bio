@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قلم ورقم</title>
+<meta name="description" content="قلم ورقم — قوالب وتقارير إكسل، وتطبيق رصد الدرجات.">
+<meta name="theme-color" content="#0f3d2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d2e'/%3E%3Cpath d='M18 44V20h6l10 15V20h6v24h-6L24 29v15z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f4f6f5;
+    --card:#ffffff;
+    --ink:#12201b;
+    --muted:#5c6b64;
+    --brand:#0f3d2e;
+    --brand-2:#1c6b4d;
+    --line:#e2e8e5;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI","Tahoma","Noto Naskh Arabic","Arial",sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px 18px calc(28px + env(safe-area-inset-bottom));
+    -webkit-text-size-adjust:100%;
+  }
+  main{width:100%;max-width:420px;text-align:center}
+  .mark{
+    width:64px;height:64px;margin:0 auto 16px;border-radius:18px;
+    background:var(--brand);color:#fff;font-weight:700;font-size:28px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 18px rgba(15,61,46,.18);
+  }
+  h1{font-size:30px;line-height:1.25;margin:0 0 8px}
+  .sub{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 26px}
+  nav{display:flex;flex-direction:column;gap:12px}
+  a.btn{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:10px;min-height:60px;padding:0 18px;border-radius:14px;
+    text-decoration:none;font-size:17px;font-weight:600;
+    border:1px solid transparent;
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .08s ease, box-shadow .15s ease;
+  }
+  a.btn:active{transform:scale(.99)}
+  a.primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,61,46,.20)}
+  a.primary:hover{background:var(--brand-2)}
+  a.secondary{background:var(--card);color:var(--brand);border-color:var(--line);box-shadow:0 2px 8px rgba(18,32,27,.05)}
+  a.secondary:hover{border-color:#c9d6d0}
+  .arrow{font-size:18px;opacity:.75}
+  footer{margin-top:26px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0d1512;--card:#16211d;--ink:#eef3f0;--muted:#9fb0a8;--line:#243029}
+    a.secondary{box-shadow:none}
+    a.secondary:hover{border-color:#33443b}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">ق</div>
+  <h1>قلم ورقم</h1>
+  <p class="sub">إكسل وتقارير للمحاسبين، وتطبيق رصد درجات للمدرسين.</p>
+  <nav>
+    <a class="btn primary" href="https://nafezly.com/u/hassan_nabil_acc" rel="noopener">
+      <span>قوالب وتقارير الإكسل</span><span class="arrow" aria-hidden="true">‹</span>
+    </a>
+    <a class="btn secondary" href="https://reda-hello-school.github.io/rased/reset.html" rel="noopener">
+      <span>تطبيق رصد الدرجات</span><span class="arrow" aria-hidden="true">‹</span>
+    </a>
+  </nav>
+  <footer>قلم ورقم — إكسل المحاسب</footer>
+</main>
+</body>
+</html>
